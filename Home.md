@@ -6,6 +6,4 @@ https://github.com/gjohnson0707/BIDD330_Spring_2026/wiki/Intermediate-Power-BI-a
 Assignment 5
 [MicrosoftFabric.docx](https://github.com/user-attachments/files/28042364/MicrosoftFabric.docx)
 
-Assignment 6
-
-https://github.com/gjohnson0707/BIDD330_Spring_2026/wiki/Powershell-Learnings
+Assignment 6 https://github.com/gjohnson0707/BIDD330_Spring_2026/wiki/Powershell-Learnings
